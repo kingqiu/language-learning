@@ -1,0 +1,4 @@
+interface:
+  display_name: "纸艺单词拼写课"
+  short_description: "输入教材单词，自动制作五年级纸艺故事、听写与自查竖屏视频"
+  default_prompt: "用 $paper-spelling-video 将我输入的教材词条制作成纸艺拼写短视频。"

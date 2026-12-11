@@ -1,0 +1,4 @@
+interface:
+  display_name: "纸艺情境句"
+  short_description: "输入一个教材词，通过同一幕纸艺生活场景教五年级孩子开口说出完整英文句子"
+  default_prompt: "用 $paper-sentence-video 把我输入的教材词做成有整句示范、跟读和独立复述的纸艺短片。"

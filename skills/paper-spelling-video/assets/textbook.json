@@ -1,0 +1,983 @@
+{
+  "source": "用户提供的五年级英语教材词表图片，Unit 1–8 及 Proper nouns；星号按原图记录。",
+  "entries": [
+    {
+      "word": "go jogging",
+      "meaning": "去慢跑",
+      "unit": "Unit 1",
+      "starred": false
+    },
+    {
+      "word": "go fishing",
+      "meaning": "去钓鱼",
+      "unit": "Unit 1",
+      "starred": false
+    },
+    {
+      "word": "do chores",
+      "meaning": "做家务",
+      "unit": "Unit 1",
+      "starred": false
+    },
+    {
+      "word": "watch TV",
+      "meaning": "看电视",
+      "unit": "Unit 1",
+      "starred": false
+    },
+    {
+      "word": "play with friends",
+      "meaning": "和朋友一起玩",
+      "unit": "Unit 1",
+      "starred": false
+    },
+    {
+      "word": "have a picnic",
+      "meaning": "野餐",
+      "unit": "Unit 1",
+      "starred": false
+    },
+    {
+      "word": "busy",
+      "meaning": "忙碌的",
+      "unit": "Unit 1",
+      "starred": true
+    },
+    {
+      "word": "weekend",
+      "meaning": "周末",
+      "unit": "Unit 1",
+      "starred": false
+    },
+    {
+      "word": "plan",
+      "meaning": "计划",
+      "unit": "Unit 1",
+      "starred": false
+    },
+    {
+      "word": "early",
+      "meaning": "早的",
+      "unit": "Unit 1",
+      "starred": true
+    },
+    {
+      "word": "catch",
+      "meaning": "抓住",
+      "unit": "Unit 1",
+      "starred": true
+    },
+    {
+      "word": "any",
+      "meaning": "任何",
+      "unit": "Unit 1",
+      "starred": true
+    },
+    {
+      "word": "robot",
+      "meaning": "机器人",
+      "unit": "Unit 1",
+      "starred": true
+    },
+    {
+      "word": "sock",
+      "meaning": "袜子",
+      "unit": "Unit 1",
+      "starred": true
+    },
+    {
+      "word": "sweep",
+      "meaning": "打扫；清扫",
+      "unit": "Unit 1",
+      "starred": true
+    },
+    {
+      "word": "warm up",
+      "meaning": "热身",
+      "unit": "Unit 1",
+      "starred": false
+    },
+    {
+      "word": "more ... than",
+      "meaning": "超过；比……更……",
+      "unit": "Unit 1",
+      "starred": false
+    },
+    {
+      "word": "do exercise",
+      "meaning": "做运动",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "eat healthy food",
+      "meaning": "吃健康的食物",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "drink a lot of water",
+      "meaning": "多喝水",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "get enough sleep",
+      "meaning": "保证充足的睡眠",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "strong",
+      "meaning": "强壮的",
+      "unit": "Unit 2",
+      "starred": true
+    },
+    {
+      "word": "poster",
+      "meaning": "海报",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "about",
+      "meaning": "关于",
+      "unit": "Unit 2",
+      "starred": true
+    },
+    {
+      "word": "habit",
+      "meaning": "习惯",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "junk food",
+      "meaning": "垃圾食品",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "must",
+      "meaning": "必须",
+      "unit": "Unit 2",
+      "starred": true
+    },
+    {
+      "word": "less",
+      "meaning": "更少的",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "hard",
+      "meaning": "难的",
+      "unit": "Unit 2",
+      "starred": true
+    },
+    {
+      "word": "try",
+      "meaning": "尝试",
+      "unit": "Unit 2",
+      "starred": true
+    },
+    {
+      "word": "lie",
+      "meaning": "躺",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "ill",
+      "meaning": "生病的",
+      "unit": "Unit 2",
+      "starred": true
+    },
+    {
+      "word": "a glass of",
+      "meaning": "一杯",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "Me too.",
+      "meaning": "我也是。",
+      "unit": "Unit 2",
+      "starred": false
+    },
+    {
+      "word": "north",
+      "meaning": "北方",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "south",
+      "meaning": "南方",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "east",
+      "meaning": "东方",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "west",
+      "meaning": "西方",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "capital",
+      "meaning": "首都",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "museum",
+      "meaning": "博物馆",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "palace",
+      "meaning": "王宫；宫殿",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "tourist",
+      "meaning": "游客",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "visit",
+      "meaning": "参观；拜访",
+      "unit": "Unit 3",
+      "starred": true
+    },
+    {
+      "word": "northwest",
+      "meaning": "西北",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "across",
+      "meaning": "穿过",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "fish and chips",
+      "meaning": "炸鱼薯条",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "popular",
+      "meaning": "流行的；受欢迎的",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "wine",
+      "meaning": "葡萄酒",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "on foot",
+      "meaning": "步行",
+      "unit": "Unit 3",
+      "starred": false
+    },
+    {
+      "word": "mountain",
+      "meaning": "山",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "cave",
+      "meaning": "洞穴",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "waterfall",
+      "meaning": "瀑布",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "hotel",
+      "meaning": "酒店",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "holiday",
+      "meaning": "假期",
+      "unit": "Unit 4",
+      "starred": true
+    },
+    {
+      "word": "will",
+      "meaning": "将；将要",
+      "unit": "Unit 4",
+      "starred": true
+    },
+    {
+      "word": "soon",
+      "meaning": "很快；马上",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "shall",
+      "meaning": "（表示将来的可能性）将",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "high-speed train",
+      "meaning": "高铁",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "explore",
+      "meaning": "探索",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "pagoda",
+      "meaning": "塔",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "stay",
+      "meaning": "待；暂住",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "cave house",
+      "meaning": "窑洞",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "famous",
+      "meaning": "著名的",
+      "unit": "Unit 4",
+      "starred": true
+    },
+    {
+      "word": "deep-fried cake",
+      "meaning": "油炸糕",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "wonderful",
+      "meaning": "令人惊奇的；令人赞叹的",
+      "unit": "Unit 4",
+      "starred": true
+    },
+    {
+      "word": "view",
+      "meaning": "景色；风景",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "It sounds great.",
+      "meaning": "听起来很棒。",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "I can't wait to go!",
+      "meaning": "我等不及要去了！",
+      "unit": "Unit 4",
+      "starred": false
+    },
+    {
+      "word": "get sunlight",
+      "meaning": "获取阳光",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "get food and water",
+      "meaning": "获取食物和水",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "grow",
+      "meaning": "生长",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "change",
+      "meaning": "变化",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "move",
+      "meaning": "移动",
+      "unit": "Unit 5",
+      "starred": true
+    },
+    {
+      "word": "living",
+      "meaning": "有生命的",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "non-living",
+      "meaning": "无生命的",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "thing",
+      "meaning": "东西",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "air",
+      "meaning": "空气",
+      "unit": "Unit 5",
+      "starred": true
+    },
+    {
+      "word": "by themselves",
+      "meaning": "独自地；无需外力地",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "important",
+      "meaning": "重要的",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "by itself",
+      "meaning": "独自地；无需外力地",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "look around",
+      "meaning": "环顾",
+      "unit": "Unit 5",
+      "starred": false
+    },
+    {
+      "word": "smoke",
+      "meaning": "烟",
+      "unit": "Unit 6",
+      "starred": false
+    },
+    {
+      "word": "dirty",
+      "meaning": "脏的",
+      "unit": "Unit 6",
+      "starred": true
+    },
+    {
+      "word": "rubbish",
+      "meaning": "垃圾",
+      "unit": "Unit 6",
+      "starred": false
+    },
+    {
+      "word": "recycle",
+      "meaning": "回收利用",
+      "unit": "Unit 6",
+      "starred": false
+    },
+    {
+      "word": "reduce",
+      "meaning": "减少",
+      "unit": "Unit 6",
+      "starred": false
+    },
+    {
+      "word": "natural resources",
+      "meaning": "自然资源",
+      "unit": "Unit 6",
+      "starred": false
+    },
+    {
+      "word": "call",
+      "meaning": "把……叫做",
+      "unit": "Unit 6",
+      "starred": true
+    },
+    {
+      "word": "wood",
+      "meaning": "木材",
+      "unit": "Unit 6",
+      "starred": false
+    },
+    {
+      "word": "land",
+      "meaning": "土地",
+      "unit": "Unit 6",
+      "starred": false
+    },
+    {
+      "word": "why",
+      "meaning": "为什么",
+      "unit": "Unit 6",
+      "starred": true
+    },
+    {
+      "word": "clean",
+      "meaning": "干净的",
+      "unit": "Unit 6",
+      "starred": true
+    },
+    {
+      "word": "hurt",
+      "meaning": "伤害",
+      "unit": "Unit 6",
+      "starred": true
+    },
+    {
+      "word": "factory",
+      "meaning": "工厂",
+      "unit": "Unit 6",
+      "starred": false
+    },
+    {
+      "word": "near",
+      "meaning": "在……附近",
+      "unit": "Unit 6",
+      "starred": true
+    },
+    {
+      "word": "those",
+      "meaning": "那些",
+      "unit": "Unit 6",
+      "starred": true
+    },
+    {
+      "word": "turn off",
+      "meaning": "关掉",
+      "unit": "Unit 6",
+      "starred": false
+    },
+    {
+      "word": "aunt",
+      "meaning": "阿姨；姑母；姨母；伯母；舅母；婶母",
+      "unit": "Unit 7",
+      "starred": true
+    },
+    {
+      "word": "uncle",
+      "meaning": "舅父；叔父；伯父；姑父；姨父",
+      "unit": "Unit 7",
+      "starred": true
+    },
+    {
+      "word": "together",
+      "meaning": "一起",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "celebrate",
+      "meaning": "庆祝",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "main",
+      "meaning": "主要的",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "eve",
+      "meaning": "前夕",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "stocking",
+      "meaning": "长筒袜",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "visit relatives",
+      "meaning": "拜访亲戚；探亲",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "eat mooncakes",
+      "meaning": "吃月饼",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "have a dragon boat race",
+      "meaning": "进行龙舟比赛",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "watch lanterns",
+      "meaning": "赏花灯",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "next month",
+      "meaning": "下个月",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "make jiaozi",
+      "meaning": "包饺子",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "watch a lion dance",
+      "meaning": "观看舞狮表演",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "have a big meal",
+      "meaning": "吃大餐",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "put up",
+      "meaning": "搭建；张贴；挂起",
+      "unit": "Unit 7",
+      "starred": false
+    },
+    {
+      "word": "fast",
+      "meaning": "快的",
+      "unit": "Unit 8",
+      "starred": true
+    },
+    {
+      "word": "slow",
+      "meaning": "慢的",
+      "unit": "Unit 8",
+      "starred": true
+    },
+    {
+      "word": "excited",
+      "meaning": "兴奋的",
+      "unit": "Unit 8",
+      "starred": true
+    },
+    {
+      "word": "unhappy",
+      "meaning": "不开心的",
+      "unit": "Unit 8",
+      "starred": false
+    },
+    {
+      "word": "feel",
+      "meaning": "觉得；感到",
+      "unit": "Unit 8",
+      "starred": true
+    },
+    {
+      "word": "feeling",
+      "meaning": "感情；情绪",
+      "unit": "Unit 8",
+      "starred": false
+    },
+    {
+      "word": "relaxed",
+      "meaning": "放松的",
+      "unit": "Unit 8",
+      "starred": false
+    },
+    {
+      "word": "person",
+      "meaning": "人",
+      "unit": "Unit 8",
+      "starred": false
+    },
+    {
+      "word": "imagination",
+      "meaning": "想象；想象力",
+      "unit": "Unit 8",
+      "starred": false
+    },
+    {
+      "word": "imagine",
+      "meaning": "想象",
+      "unit": "Unit 8",
+      "starred": false
+    },
+    {
+      "word": "all over the world",
+      "meaning": "世界各地",
+      "unit": "Unit 8",
+      "starred": false
+    },
+    {
+      "word": "China",
+      "meaning": "中国",
+      "unit": "Proper nouns",
+      "page": 26
+    },
+    {
+      "word": "France",
+      "meaning": "法国",
+      "unit": "Proper nouns",
+      "page": 26
+    },
+    {
+      "word": "UK",
+      "meaning": "英国",
+      "unit": "Proper nouns",
+      "page": 26
+    },
+    {
+      "word": "Paris",
+      "meaning": "巴黎",
+      "unit": "Proper nouns",
+      "page": 26
+    },
+    {
+      "word": "the Eiffel Tower",
+      "meaning": "埃菲尔铁塔",
+      "unit": "Proper nouns",
+      "page": 26
+    },
+    {
+      "word": "Big Ben",
+      "meaning": "大本钟",
+      "unit": "Proper nouns",
+      "page": 26
+    },
+    {
+      "word": "Venice",
+      "meaning": "威尼斯",
+      "unit": "Proper nouns",
+      "page": 27
+    },
+    {
+      "word": "Italy",
+      "meaning": "意大利",
+      "unit": "Proper nouns",
+      "page": 27
+    },
+    {
+      "word": "Suzhou",
+      "meaning": "苏州",
+      "unit": "Proper nouns",
+      "page": 27
+    },
+    {
+      "word": "Asia",
+      "meaning": "亚洲",
+      "unit": "Proper nouns",
+      "page": 28
+    },
+    {
+      "word": "the Great Wall",
+      "meaning": "长城",
+      "unit": "Proper nouns",
+      "page": 28
+    },
+    {
+      "word": "Beijing roast duck",
+      "meaning": "北京烤鸭",
+      "unit": "Proper nouns",
+      "page": 28
+    },
+    {
+      "word": "Europe",
+      "meaning": "欧洲",
+      "unit": "Proper nouns",
+      "page": 29
+    },
+    {
+      "word": "London",
+      "meaning": "伦敦",
+      "unit": "Proper nouns",
+      "page": 29
+    },
+    {
+      "word": "Tower Bridge",
+      "meaning": "伦敦塔桥",
+      "unit": "Proper nouns",
+      "page": 29
+    },
+    {
+      "word": "the British Museum",
+      "meaning": "大英博物馆",
+      "unit": "Proper nouns",
+      "page": 29
+    },
+    {
+      "word": "the Louvre Museum",
+      "meaning": "卢浮宫博物馆",
+      "unit": "Proper nouns",
+      "page": 29
+    },
+    {
+      "word": "India",
+      "meaning": "印度",
+      "unit": "Proper nouns",
+      "page": 31
+    },
+    {
+      "word": "Japan",
+      "meaning": "日本",
+      "unit": "Proper nouns",
+      "page": 31
+    },
+    {
+      "word": "Canada",
+      "meaning": "加拿大",
+      "unit": "Proper nouns",
+      "page": 31
+    },
+    {
+      "word": "North America",
+      "meaning": "北美洲",
+      "unit": "Proper nouns",
+      "page": 31
+    },
+    {
+      "word": "Harbin",
+      "meaning": "哈尔滨",
+      "unit": "Proper nouns",
+      "page": 32
+    },
+    {
+      "word": "the Ice and Snow World",
+      "meaning": "冰雪大世界",
+      "unit": "Proper nouns",
+      "page": 32
+    },
+    {
+      "word": "the Northeast Tiger Forest Park",
+      "meaning": "东北虎林园",
+      "unit": "Proper nouns",
+      "page": 32
+    },
+    {
+      "word": "Mount Lushan",
+      "meaning": "庐山",
+      "unit": "Proper nouns",
+      "page": 38
+    },
+    {
+      "word": "the Milky Way",
+      "meaning": "银河",
+      "unit": "Proper nouns",
+      "page": 38
+    },
+    {
+      "word": "Yan'an",
+      "meaning": "延安",
+      "unit": "Proper nouns",
+      "page": 40
+    },
+    {
+      "word": "Yan'an Revolutionary Memorial Hall",
+      "meaning": "延安革命纪念馆",
+      "unit": "Proper nouns",
+      "page": 40
+    },
+    {
+      "word": "Pagoda Hill",
+      "meaning": "宝塔山",
+      "unit": "Proper nouns",
+      "page": 40
+    },
+    {
+      "word": "the Hukou Waterfall",
+      "meaning": "壶口瀑布",
+      "unit": "Proper nouns",
+      "page": 40
+    },
+    {
+      "word": "Shaanxi Province",
+      "meaning": "陕西省",
+      "unit": "Proper nouns",
+      "page": 41
+    },
+    {
+      "word": "the Yellow River",
+      "meaning": "黄河",
+      "unit": "Proper nouns",
+      "page": 41
+    },
+    {
+      "word": "the Palace Museum",
+      "meaning": "故宫博物院",
+      "unit": "Proper nouns",
+      "page": 43
+    },
+    {
+      "word": "Sanya",
+      "meaning": "三亚",
+      "unit": "Proper nouns",
+      "page": 45
+    },
+    {
+      "word": "Spring Festival",
+      "meaning": "春节",
+      "unit": "Proper nouns",
+      "page": 74
+    },
+    {
+      "word": "Lantern Festival",
+      "meaning": "元宵节",
+      "unit": "Proper nouns",
+      "page": 74
+    },
+    {
+      "word": "Dragon Boat Festival",
+      "meaning": "端午节",
+      "unit": "Proper nouns",
+      "page": 74
+    },
+    {
+      "word": "Mid-Autumn Festival",
+      "meaning": "中秋节",
+      "unit": "Proper nouns",
+      "page": 74
+    },
+    {
+      "word": "Christmas",
+      "meaning": "圣诞节",
+      "unit": "Proper nouns",
+      "page": 77
+    }
+  ]
+}

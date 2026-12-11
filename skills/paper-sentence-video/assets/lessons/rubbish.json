@@ -1,0 +1,21 @@
+{
+  "word": "rubbish",
+  "unit": "Unit 6",
+  "meaning": "垃圾",
+  "source": "original",
+  "sense": "垃圾",
+  "sentence": "Please put the rubbish in the bin.",
+  "translation": "请把垃圾放进垃圾桶里。",
+  "chunks": ["Please put the rubbish", "in the bin."],
+  "setup_zh": "放学了，同桌正要走，地上还留着一个纸团。",
+  "intent_zh": "你想提醒同桌把垃圾收好。",
+  "prompt_zh": "同桌正要走，你会怎么提醒他？",
+  "scene": {
+    "setting": "classroom",
+    "prop": "bin",
+    "item": "scrap",
+    "itemCount": 1,
+    "action": "collect",
+    "sceneLabel": "放学时的教室"
+  }
+}
